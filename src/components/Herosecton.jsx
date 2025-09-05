@@ -28,7 +28,7 @@ const Herosecton = () => {
         <div className="w-full md:w-1/2 flex justify-center">
           <img
             className="w-60 h-60 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full hover:shadow-cyan-500  object-cover shadow-xl transition-transform duration-300 hover:scale-105"
-            src="src/assets/ar.jpg"
+            src="ar.jpg"
             alt="Abdul Rehman"
           />
         </div>
